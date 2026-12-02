@@ -274,3 +274,16 @@ ones CI cannot:
    folder. A failure blocks the release.
 4. Attach `ringpad-vX.Y.Z-padmint.json` (a copy of `padmint.json`) and
    `SHA256SUMS`. Never attach an IPA, generated code, disc data or saves.
+
+## Repository map
+
+| Path | Purpose |
+|---|---|
+| [Building](BUILDING.md) | Development builds, tracing, static discovery, Simulator and device runs, releasing |
+| [Status](STATUS.md) · [Follow-ups](FOLLOW-UPS.md) | What is verified, and what is next |
+| [`scripts/recomp/`](../scripts/recomp/) | Block discovery and C++ generation |
+| [`port/recomp/`](../port/recomp/) | The executor that runs recompiled blocks inside Flycast |
+| [`port/apple/ios/`](../port/apple/ios/) | iPhone/iPad app: menus, import and diagnostics |
+| [`port/dcpad/`](../port/dcpad/) | Dreamcast touch controls and controller input |
+| [`padmint.json`](../padmint.json) | PadMint build recipe |
+| [`tests/`](../tests/) | Host tests, iOS UI tests and scripted acceptance routes |
